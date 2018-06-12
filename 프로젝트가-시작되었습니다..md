@@ -1,0 +1,4 @@
+* DTO 구성
+* private String id;
+* private String name;
+* private int money;
